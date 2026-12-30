@@ -96,7 +96,7 @@ const standards = [
         code: 'prEN 18229-1',
         formerly: 'prEN 18284',
         title: 'AI system requirements – Part 1: Quality and governance of data sets in AI',
-        stage: 20,
+        stage: 40,
         scope: 'This document provides guidance and requirements for the creation and management of datasets in the context of AI, including design choices, data collection and preparation. It defines metrics and methodology to assess dataset quality characteristics such as representativeness, relevance, completeness and correctness. This encompasses consideration of any data, including training data, validation data and test data, and to be used in conjunction with any AI technology.',
         substackLinks: []
     },
@@ -249,6 +249,7 @@ const normativeReferences = [
 const internalReferences = [
     { source: 'prEN18283', target: 'prEN18284' },
     { source: 'prEN18228', target: 'prEN18229-3' },
+    { source: 'prEN18229-1', target: 'prEN18229-1' },
       { source: 'prEN18229-3', target: 'prEN18228' },
       { source: 'prEN18229-4', target: 'prEN18286' },
       { source: 'prEN18229-4', target: 'prEN18228' },
@@ -268,6 +269,12 @@ const internalReferences = [
 
 // Changelog entries (newest first)
 const changelog = [
+      {
+        date: '2026-12-29',
+        standard: 'prEN 18229-1',
+        type: 'Stage progression',
+        description: 'Enquiry ballot started'
+    },
     {
         date: '2026-11-19',
         standard: 'prEN 18229-4',
