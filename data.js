@@ -98,7 +98,7 @@ const standards = [
         title: 'AI system requirements – Part 1: Quality and governance of data sets in AI',
         stage: 40,
         scope: 'This document provides guidance and requirements for the creation and management of datasets in the context of AI, including design choices, data collection and preparation. It defines metrics and methodology to assess dataset quality characteristics such as representativeness, relevance, completeness and correctness. This encompasses consideration of any data, including training data, validation data and test data, and to be used in conjunction with any AI technology.',
-        substackLinks: []
+        substackLinks: [{label:'Analysis', url:'https://adamleonsmith.substack.com/p/your-test-data-is-your-evidence-inside'}]
     },
     {
         id: 'prEN18229-2',
@@ -108,7 +108,7 @@ const standards = [
         referencedBy: ['prEN18229-1'],
         stage: 40,
         scope: 'This document defines concepts, measures and requirements for assessment and treatment of bias in AI systems. This includes bias unwanted by the AI Provider and AI Deployer according to their specification of the AI system, in the context of the AI Act. This encompasses consideration of data bias including any data used to build or assess the AI system, but also system or model bias that can result from algorithmic factors, such as algorithm design choices.',
-        substackLinks: []
+        substackLinks: [{label:'Analysis', url:'https://adamleonsmith.substack.com/p/the-cenclc-standard-pren-18283-artificial'}]
     },
     {
         id: 'prEN18229-3',
@@ -126,7 +126,7 @@ const standards = [
         title: 'AI system requirements – Part 4: Transparency',
         stage: 40,
         scope: 'This document provides terminology, concepts, requirements, and guidance for the transparency AI systems. It is primarily intended for organizations placing on the market or putting into service AI systems and is not specific to any particular sector.',
-        substackLinks: []
+        substackLinks: [{label:'Video', url:'https://lnkd.in/p/ec9jvbqe'}]
     },
     {
         id: 'prEN18229-5',
